@@ -1,5 +1,5 @@
-gcc -Wall -Wextra srv.c -o srv || exit 1
-gcc -Wall -Wextra cl.c  -o cl  || exit 1
+gcc -Wall -Wextra srv.c -o srv -lsocket -lnsl || exit 1
+gcc -Wall -Wextra cl.c  -o cl -lsocket -lnsl || exit 1
 
 ./srv &
 SRV_PID=$!
